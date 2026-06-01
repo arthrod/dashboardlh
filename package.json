@@ -163,6 +163,6 @@
     "typescript": "5.3.3",
     "uuidv4": "^6.2.13",
     "vite-tsconfig-paths": "^4.3.1",
-    "vitest": "^2.1.5"
+    "vitest": "^4.1.0"
   }
 }
